@@ -1,0 +1,102 @@
+# Expense Tracker
+
+A responsive Expense Tracker application built with **React, TypeScript, Tailwind CSS, and Vite**. It helps users manage their income and expenses, track their balance, and maintain transaction records using browser LocalStorage.
+
+## Features
+
+- **Dashboard:** View total balance, income, and expenses.
+- **Add Transactions:** Add new income and expense records.
+- **Edit Transactions:** Update existing transaction details.
+- **Delete Transactions:** Remove transactions when they are no longer needed.
+- **Income & Expense Calculation:** Automatically calculate totals and available balance.
+- **Transaction Categories:** Organize transactions into categories such as Food, Shopping, Salary, and Bills.
+- **Form Validation:** Prevent empty titles and invalid or non-positive amounts.
+- **LocalStorage:** Save transaction data in the browser so it remains available after refreshing the page.
+
+## Tech Stack
+
+- React
+- TypeScript
+- Tailwind CSS
+- Vite
+- HTML
+- Browser LocalStorage
+
+## Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd expense-tracker
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to view the application.
+
+## Project Structure
+
+```text
+expense-tracker/
+├── public/
+├── src/
+│   ├── components/
+│   │   └── StatCard.tsx
+│   ├── types/
+│   │   └── transaction.ts
+│   ├── App.tsx
+│   ├── index.css
+│   └── main.tsx
+├── index.html
+├── package.json
+├── tsconfig.json
+└── vite.config.ts
+```
+
+## What I Learned
+
+Through this project, I practised:
+
+- Building reusable React components.
+- Managing application state with `useState`.
+- Working with TypeScript interfaces and type definitions.
+- Handling controlled inputs and form submissions.
+- Using array methods such as `map()`, `filter()`, and `reduce()`.
+- Implementing Add, Edit, and Delete functionality.
+- Persisting application data with LocalStorage.
+- Styling interfaces with Tailwind CSS.
+
+## Future Improvements
+
+- Search transactions.
+- Filter transactions by category and type.
+- Monthly income and expense analytics.
+- Spending charts and visual reports.
+- Improved mobile responsiveness.
+- Deploy the application online.
+
+## Author
+
+Mohammed Waqi Ahmed
+
+GitHub: [WaqiMohammed](https://github.com/WaqiMohammed)
+
+---
+
+Built as a hands-on project to strengthen my React and TypeScript development skills.
